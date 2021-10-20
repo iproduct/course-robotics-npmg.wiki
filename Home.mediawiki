@@ -31,6 +31,9 @@ The main robotics hardware platforms will be used during the project:
 ==== Opensource Hardware and Software: Arduino - GPIO, Sensors and Effectors. Communication Protocols (UART, Serial, USB, SPI, I2C). Using Arduino IDE. ====
 
 ===== Arduino  - Installation and Development =====
+# [https://wiki.seeedstudio.com/Seeeduino-XIAO/ Seeeduino XIAO Official Wiki]
+# 
+
 # [http://www.arduino.cc/ Arduino official website]
 # [http://www.arduino.cc/en/Main/Products Arduino boards, shields and kits]
 # [http://www.arduino.cc/en/Main/Software Download the Arduino Software opensource IDE]
