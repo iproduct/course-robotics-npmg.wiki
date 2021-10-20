@@ -32,7 +32,7 @@ The main robotics hardware platforms will be used during the project:
 
 ===== Arduino  - Installation and Development =====
 # [https://wiki.seeedstudio.com/Seeeduino-XIAO/ Seeeduino XIAO Official Wiki]
-# 
+# Click on File > Preference, and fill Additional Boards Manager URLs with the url below: [https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json]
 
 # [http://www.arduino.cc/ Arduino official website]
 # [http://www.arduino.cc/en/Main/Products Arduino boards, shields and kits]
