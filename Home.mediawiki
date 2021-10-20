@@ -28,8 +28,6 @@ The main robotics hardware platforms will be used during the project:
 # [https://learn.sparkfun.com/tutorials/serial-basic-hookup-guide Serial Basic Hookup Guide]
 
 
-
-
 ==== Opensource Hardware and Software: Arduino - GPIO, Sensors and Effectors. Communication Protocols (UART, Serial, USB, SPI, I2C). Using Arduino IDE. ====
 
 ===== Arduino  - Installation and Development =====
@@ -40,10 +38,12 @@ The main robotics hardware platforms will be used during the project:
 # [https://learn.sparkfun.com/tutorials/how-to-install-an-attiny-bootloader-with-virtual-usb How to Install an ATtiny Bootloader With Virtual USB]
 
 ===== Arduino In Bulgarian =====
+# [https://asm32.info/content/_files/arduino.pdf Ардуино програмиране - С. Енков]
 # [http://playground.arduino.cc/Bulgarian/Nachalo Bulgarian Arduino tutorials, examples, blogs]
 # [http://www.robotev.com/downloads/download.php?f=zapoznanstvo_s_arduino_v2.pdf Книжка туториал "Запознанство с Ардуино"]
 # [http://www.robotev.com/downloads/download.php?f=arduino_knijka_za_programirane_v1.pdf Наръчник "Ардуино книжка за програмиране" Наръчник "Ардуино книжка за програмиране"]
 # [http://playground.arduino.cc/Bulgarian/Kombinirane Ардуино Игрище - примерни схеми и програми за използване на Ардуино в комбинация с различни софтуерни и хардуерни компоненти]
+
 
 ===== Arduino GPIO, SPI and I2C Tutorials =====
 # [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C from Userspace, the True Linux Way - presentation by Baruch Siach] 
