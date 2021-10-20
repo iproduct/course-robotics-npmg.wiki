@@ -29,13 +29,6 @@ The main robotics hardware platforms will be used during the project:
 
 
 
-==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
-# [http://www.lego.com/en-us/mindstorms Lego® Mindstorms® official webpage]
-# [http://www.lego.com/en-us/mindstorms/downloads/download-software EV3 SOFTWARE DOWNLOAD (PC)]
-# [http://sourceforge.net/projects/lejos/files/lejos-EV3/ LeJOS – Java for Lego® Mindstorms® for EV3 download page]
-# [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
-# [http://lejos.sourceforge.net/tools/eclipse/plugin/ev3 leJOS EV3 Eclipse plugin download page] + [http://sourceforge.net/p/lejos/wiki/Installing%20the%20Eclipse%20plugin/ Plugin installation tutorial (from menu Help / “Install New Software…”).]
-# [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
 
 ==== Opensource Hardware and Software: Arduino - GPIO, Sensors and Effectors. Communication Protocols (UART, Serial, USB, SPI, I2C). Using Arduino IDE. ====
 
@@ -89,4 +82,13 @@ The main robotics hardware platforms will be used during the project:
 # [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
 # [http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/ Enabling The I2C Interface On The Raspberry Pi]
 # [http://usb4java.org/ usb4java: A Java library to access USB devices]
+
+==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
+# [http://www.lego.com/en-us/mindstorms Lego® Mindstorms® official webpage]
+# [http://www.lego.com/en-us/mindstorms/downloads/download-software EV3 SOFTWARE DOWNLOAD (PC)]
+# [http://sourceforge.net/projects/lejos/files/lejos-EV3/ LeJOS – Java for Lego® Mindstorms® for EV3 download page]
+# [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
+# [http://lejos.sourceforge.net/tools/eclipse/plugin/ev3 leJOS EV3 Eclipse plugin download page] + [http://sourceforge.net/p/lejos/wiki/Installing%20the%20Eclipse%20plugin/ Plugin installation tutorial (from menu Help / “Install New Software…”).]
+# [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
+
 ------------------------------------------------------------------------------------------------------
